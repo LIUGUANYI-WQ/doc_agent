@@ -1,0 +1,2 @@
+# doc_agent
+一个文件管理的agent,但是你可以体会到agent的systempromt和function calling的区别,光看知识点难以充分掌握记得动手实践
